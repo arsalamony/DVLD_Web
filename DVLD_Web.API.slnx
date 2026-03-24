@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DVLD_Web.Application/DVLD_Web.Application.csproj" />
+  <Project Path="DVLD_Web.Domain/DVLD_Web.Domain.csproj" />
+  <Project Path="DVLD_Web.Infrastructure/DVLD_Web.Infrastructure.csproj" />
+  <Project Path="DVLD_Web/DVLD_Web.csproj" />
+</Solution>
